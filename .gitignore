@@ -1,0 +1,16 @@
+# dataフォルダを除く
+data/*
+ray_temp/*
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.env
+.env.*
+tmp/*
+video/*
+*.txt
+*.png
+*.log
+hf
+output/*
